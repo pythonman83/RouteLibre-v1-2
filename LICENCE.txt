@@ -1,0 +1,17 @@
+
+RouteLibre v1.2.0 — Plateforme de voyage accessible
+
+© 2026 Jean-Claude Lugo — MODE 83, Draguignan (Var)
+
+LICENCE D'UTILISATION COMMERCIALE — USAGE INDIVIDUEL
+
+En achetant ce produit, vous obtenez le droit de :
+- Utiliser, modifier et déployer l'application pour vos propres projets
+- Intégrer le code dans vos propres applications
+
+Il vous est INTERDIT de :
+- Revendre ce produit tel quel ou modifié
+- Distribuer gratuitement ou à titre commercial ce code source
+- Prétendre être l'auteur original
+
+Contact : ljc832016@gmail.com
